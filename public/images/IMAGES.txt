@@ -1,0 +1,51 @@
+IMAGE SHOT LIST — save each file here as public/images/[filename]
+
+Already in place (do not replace):
+  hero.jpg
+    Keep exactly as is. Marigold hero with soft overlay.
+
+Replace / add these eight files:
+
+1. temple-offering.jpg
+   Section: The Beginning (beside "Temple flowers are offered with devotion")
+   Look for: hands placing marigold garlands, temple steps covered in flowers,
+   baskets overflowing with offerings, women arranging garlands.
+   Avoid: deity or idol as the main subject. Flowers remain the protagonist.
+
+2. flowers-discarded.jpg
+   Section: Cinematic pause ("By evening, most of them are discarded.")
+   Look for: discarded marigold garlands, piles of temple flowers after puja,
+   flower collection bins, wilted offerings.
+   Mood: beautiful — now forgotten. Indian temple context, not a western bouquet.
+
+3. flowers-to-candles.jpg  ★ narrative bridge — highest priority after hero
+   Section: Full-width image between Transformation (text) and Craft
+   Look for: drying petals, separating flowers, soy wax with flower petals,
+   petals beside fresh candles, candle molds with botanicals.
+   This is the missing link: flowers becoming candles.
+
+4. artisan-sorting.jpg  ★ spend the most time on this one
+   Section: Craft — primary large image
+   Look for: woman on the floor sorting hundreds of marigolds, warm morning light,
+   documentary not posed, not smiling at camera — just working.
+   Indian context. Dignity through work.
+
+5. craft-hands.jpg
+   Section: Craft — secondary image (offset beside primary)
+   Look for: Indian artisan hands pouring soy wax, mixing petals, finishing candles,
+   drying or wrapping product. Not Pinterest-style western candle DIY.
+
+6. material-texture.jpg
+   Section: Why candles? (below the poem line)
+   Look for: ONE material close-up — cotton wick spool, soy wax flakes, brass bowl,
+   wooden workbench, or drying petals. Breaks up the flower-only visual rhythm.
+
+7. community.jpg
+   Section: Quiet moment before Mission (no caption)
+   Look for: women working together, wrapping finished candles, preparing products,
+   natural laughter or focus — not charity photography, not staged emotional poses.
+   Subtle proof that meaningful work creates independence.
+
+Notes:
+  - Use .jpg, landscape or portrait as suits the shot; code crops with object-cover.
+  - Once saved, refresh npm run dev — no code changes needed on your side.
