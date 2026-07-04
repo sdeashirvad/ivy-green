@@ -22,6 +22,7 @@ export default {
           DEFAULT: '#8B7355',
           light: '#A69076',
           dark: '#6B5740',
+          deep: '#3F4A38',
         },
         terracotta: {
           DEFAULT: '#B8734A',

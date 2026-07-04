@@ -182,7 +182,7 @@ export default function App() {
               scrolled ? 'text-sage' : 'text-white/90'
             }`}
           >
-            <span className="opacity-60">inspired by</span>{' '}
+            <span className="opacity-60">a venture by</span>{' '}
             <span className="italic">Ivy Green</span>
           </span>
           <button
@@ -468,45 +468,60 @@ export default function App() {
         </div>
       </section>
 
-      {/* Invitation — unchanged */}
-      <section className="bg-olive-dark py-20 sm:py-30 md:py-40">
-        <div className="mx-auto max-w-2xl px-5 text-center sm:px-8 md:px-12">
-          <Reveal>
-            <p className="font-body text-[10px] uppercase tracking-[0.4em] text-gold-muted">
-              Invitation
+      {/* Closing — last page */}
+      <section
+        className="relative flex min-h-[100svh] flex-col bg-[#3F4A38] text-[#FDFCFA]"
+        style={{ backgroundColor: '#3F4A38' }}
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_40%,rgba(253,252,250,0.04),transparent_65%)]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/15 via-transparent to-black/25"
+        />
+
+        <div className="relative flex flex-1 flex-col items-center justify-center px-5 py-28 sm:px-8 sm:py-32 md:px-12 md:py-36">
+          <Reveal className="w-full max-w-4xl text-center">
+            <p className="font-body text-[10px] uppercase tracking-[0.55em] text-[#F3EFE8]/45">
+              Ivy Green
             </p>
-            <h2 className="mt-8 font-display text-[1.75rem] font-light leading-snug text-ivory-50 sm:mt-10 sm:text-4xl md:text-5xl">
-              Something beautiful is
-              <br />
-              <span className="italic text-gold-muted">growing here.</span>
+            <h2 className="mt-10 font-display font-light sm:mt-12 md:mt-14">
+              <span className="block text-lg tracking-[0.08em] text-[#F3EFE8]/65 sm:text-xl md:text-2xl">
+                Something beautiful is
+              </span>
+              <span className="mt-3 block text-[clamp(2.75rem,11vw,6.5rem)] italic leading-[0.92] text-[#FDFCFA] sm:mt-4">
+                growing here.
+              </span>
             </h2>
           </Reveal>
 
-          <Reveal
-            delay={300}
-            className="mt-10 flex flex-col items-stretch gap-3 sm:mt-12 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center sm:gap-4"
-          >
-            <button className="border border-gold-muted/40 px-6 py-3.5 font-body text-[10px] uppercase tracking-[0.25em] text-gold-muted transition-all duration-500 hover:border-gold-muted hover:bg-gold-muted/10 sm:px-8 sm:py-4 sm:text-[11px] sm:tracking-[0.28em]">
+          <Reveal delay={500} className="mt-14 sm:mt-16 md:mt-20">
+            <div className="mx-auto h-px w-16 bg-[#F3EFE8]/20" />
+          </Reveal>
+
+          <Reveal delay={700} className="mt-14 text-center sm:mt-16 md:mt-20">
+            <p className="font-display text-[clamp(1.5rem,4vw,2.75rem)] font-light italic leading-snug text-[#F3EFE8]/80">
+              The story continues...
+            </p>
+          </Reveal>
+
+          <Reveal delay={1000} className="mt-12 sm:mt-14 md:mt-16">
+            <p className="font-body text-[10px] uppercase tracking-[0.45em] text-[#F3EFE8]/55 transition-colors duration-500 hover:text-[#FDFCFA] sm:text-[11px] sm:tracking-[0.5em]">
               Stay Connected
-            </button>
-            <button className="border border-ivory-100/15 px-6 py-3.5 font-body text-[10px] uppercase tracking-[0.25em] text-ivory-100/60 transition-all duration-500 hover:border-ivory-100/30 hover:text-ivory-100/90 sm:px-8 sm:py-4 sm:text-[11px] sm:tracking-[0.28em]">
-              Partner With Us
-            </button>
-            <button className="px-6 py-3.5 font-body text-[10px] uppercase tracking-[0.25em] text-ivory-100/40 transition-opacity duration-500 hover:text-ivory-100/70 sm:px-8 sm:py-4 sm:text-[11px] sm:tracking-[0.28em]">
-              Follow the Journey
-            </button>
+            </p>
           </Reveal>
         </div>
-      </section>
 
-      <footer className="border-t border-olive-dark/10 bg-ivory-50 py-10 sm:py-12">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 text-center sm:gap-4 sm:px-8 md:flex-row md:px-12 md:text-left">
-          <p className="font-display text-sm italic text-sage/70">Ivy Green</p>
-          <p className="max-w-xs font-body text-[10px] leading-relaxed tracking-wide text-sage-muted/60 sm:max-w-none">
-            A venture by Sakshi Pandey
-          </p>
-        </div>
-      </footer>
+        <footer className="relative border-t border-[#F3EFE8]/10">
+          <div className="mx-auto px-5 py-10 text-center sm:px-8 sm:py-12 md:px-12">
+            <p className="font-body text-[10px] tracking-[0.22em] text-[#F3EFE8]/35">
+              A vision by Sakshi Pandey
+            </p>
+          </div>
+        </footer>
+      </section>
     </div>
   )
 }
